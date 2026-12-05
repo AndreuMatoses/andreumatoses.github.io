@@ -12,6 +12,6 @@
 - name: Google Scholar
   url: https://scholar.google.com/citations?user=mQvQ-DYAAAAJ&hl=en
   icon: scholar
-# - name: ORCID
-#   url: https://orcid.org/0009-0000-2903-0834
-#   icon: orcid
+- name: ORCID
+  url: https://orcid.org/0009-0000-2903-0834
+  icon: orcid
